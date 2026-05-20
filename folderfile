@@ -1,0 +1,76 @@
+real-estate-management/
+│
+├── admin/
+│   ├── dashboard.php
+│   ├── property_type.php
+│   ├── country.php
+│   ├── state.php
+│   ├── city.php
+│   ├── owner.php
+│   ├── agent.php
+│   ├── user.php
+│   ├── properties.php
+│   ├── reviews.php
+│   ├── pages.php
+│   ├── search_property.php
+│   ├── profile.php
+│   ├── change_password.php
+│   └── recover_password.php
+│
+├── owner/
+│   ├── index.php (home)
+│   ├── about.php
+│   ├── properties.php
+│   ├── contact.php
+│   ├── profile.php
+│   ├── edit_profile.php
+│   ├── change_password.php
+│   ├── add_property.php
+│   ├── my_properties.php
+│   ├── received_enquiries.php
+│   └── answer_enquiries.php
+│
+├── agent/
+│   ├── index.php (home)
+│   ├── about.php
+│   ├── properties.php
+│   ├── contact.php
+│   ├── profile.php
+│   ├── edit_profile.php
+│   ├── change_password.php
+│   ├── add_property.php
+│   ├── my_properties.php
+│   ├── received_enquiries.php
+│   └── answer_enquiries.php
+│
+├── user/
+│   ├── index.php (home)
+│   ├── about.php
+│   ├── properties.php
+│   ├── contact.php
+│   ├── profile.php
+│   ├── edit_profile.php
+│   └── change_password.php
+│
+├── assets/
+│   ├── css/
+│   ├── js/
+│   └── images/
+│
+├── config/
+│   └── db.php
+│
+├── includes/
+│   ├── header.php
+│   ├── footer.php
+│   └── sidebar.php
+│
+├── functions/
+│   └── functions.php
+│
+├── index.php (landing page)
+├── login.php
+├── logout.php
+├── register.php
+└── .htaccess
+s
